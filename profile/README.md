@@ -18,7 +18,7 @@ Behavioral AI Governance Infrastructure focused on execution-time governance, ru
 |---|---|---|
 | Canonical Standards | [Hollow_House_Standards_Library](https://github.com/Hollow-house-institute/Hollow_House_Standards_Library) | Governance glossary, ontology, doctrine, standards mappings |
 | Runtime Governance | [HHI_GOV_01](https://github.com/Hollow-house-institute/HHI_GOV_01) | Execution-time governance runtime infrastructure |
-| Runtime Evidence | [HHI_Runtime_Proof](https://github.com/Hollow-house-institute/HHI_Runtime_Proof) | Replay-capable telemetry and runtime proof |
+| Runtime Evidence | [HHI_Runtime_Proof](https://github.com/Hollow-house-institute/HHI_Runtime_Proof) | Replay-capable telemetry and runtime proof (archived proof snapshot) |
 | Governance Audits | [HHI_Audits](https://github.com/Hollow-house-institute/HHI_Audits) | Drift audits and governance case studies |
 | Portfolio Layer | [HHI_Career_Runtime](https://github.com/Hollow-house-institute/HHI_Career_Runtime) | Operational governance implementation evidence |
 
